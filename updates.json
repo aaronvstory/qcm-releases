@@ -3,6 +3,16 @@
     "quick-container-manager@local": {
       "updates": [
         {
+          "version": "2.7.1",
+          "update_link": "https://github.com/aaronvstory/qcm-releases/releases/download/v2.7.1/quick-container-manager.xpi",
+          "update_hash": "sha256:2f130fc4d22ff42160b6e0d469a7e08db5abc463f19f8ce9a65c8562ccf3529c",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "109.0"
+            }
+          }
+        },
+        {
           "version": "2.7.0",
           "update_link": "https://github.com/aaronvstory/qcm-releases/releases/download/v2.7.0/quick-container-manager.xpi",
           "update_hash": "sha256:36abdb59a78aea8253292b80444a5b5362378e44f5898db8844b1f21e4583bd6",
